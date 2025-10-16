@@ -1,0 +1,57 @@
+{
+  "name": "medlearn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server.js",
+    "client": "vite",
+    "build": "vite build",
+    "start": "node server.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@google/genai": "^1.22.0",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/material": "^7.3.4",
+    "@mui/x-date-pickers": "^8.14.0",
+    "@mui/x-date-pickers-pro": "^8.14.0",
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.3.0",
+    "@supabase/supabase-js": "^2.57.2",
+    "axios": "^1.12.2",
+    "cohere-ai": "^7.19.0",
+    "confetti": "^2.0.6",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.18",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "helmet": "^8.1.0",
+    "lucide-react": "^0.544.0",
+    "mammoth": "^1.11.0",
+    "mongoose": "^8.18.0",
+    "morgan": "^1.10.1",
+    "multer": "^1.4.4-lts.1",
+    "multer-gridfs-storage": "^5.0.2",
+    "pdf2json": "^3.2.2",
+    "pdfjs-dist": "^5.4.296",
+    "pptx-parser": "^1.1.7-beta.9",
+    "react": "^19.2.0",
+    "react-confetti": "^6.4.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^6.30.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^8.2.0",
+    "vite": "^5.1.0"
+  }
+}
